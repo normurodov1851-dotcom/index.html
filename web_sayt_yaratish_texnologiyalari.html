@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web-sayt yaratish texnologiyalari</title>
+  <style>
+    :root{
+      --primary:#1f4e79;
+      --accent:#2e86de;
+      --light:#f5f8fc;
+      --dark:#1c2833;
+      --muted:#5d6d7e;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Times New Roman", serif;
+      background:linear-gradient(135deg,#eef4fb,#ffffff);
+      color:var(--dark);
+      line-height:1.6;
+    }
+    header{
+      background:linear-gradient(120deg,var(--primary),var(--accent));
+      color:white;
+      padding:48px 20px;
+      text-align:center;
+    }
+    header h1{
+      margin:0 0 10px;
+      font-size:40px;
+    }
+    header p{
+      margin:0;
+      font-size:20px;
+      opacity:.95;
+    }
+    nav{
+      background:#fff;
+      box-shadow:0 2px 10px rgba(0,0,0,.08);
+      padding:14px 20px;
+      position:sticky;
+      top:0;
+      z-index:10;
+      text-align:center;
+    }
+    nav a{
+      color:var(--primary);
+      text-decoration:none;
+      margin:0 14px;
+      font-weight:bold;
+      transition:.25s;
+      padding:8px 10px;
+      border-radius:6px;
+    }
+    nav a:hover{
+      background:var(--light);
+      color:var(--accent);
+    }
+    .container{
+      max-width:1100px;
+      margin:30px auto;
+      padding:0 18px 40px;
+    }
+    .card{
+      background:var(--card);
+      border-radius:16px;
+      padding:28px;
+      margin-bottom:24px;
+      box-shadow:0 8px 24px rgba(31,78,121,.08);
+    }
+    h2{
+      color:var(--primary);
+      margin-top:0;
+      font-size:30px;
+    }
+    h3{
+      color:var(--accent);
+      margin-bottom:8px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:18px;
+    }
+    ul{
+      margin:10px 0 0 20px;
+    }
+    .code{
+      background:#f0f4f8;
+      border-left:5px solid var(--accent);
+      padding:18px;
+      border-radius:10px;
+      overflow:auto;
+      font-family:"Courier New", monospace;
+      white-space:pre-wrap;
+      font-size:15px;
+    }
+    .btn{
+      display:inline-block;
+      background:var(--accent);
+      color:white;
+      text-decoration:none;
+      padding:12px 20px;
+      border-radius:8px;
+      font-weight:bold;
+      transition:.25s;
+      margin-top:10px;
+    }
+    .btn:hover{
+      background:var(--primary);
+      transform:translateY(-1px);
+    }
+    .hyperlinks a{
+      text-decoration:none;
+      color:var(--primary);
+      font-weight:bold;
+      transition:.25s;
+      margin-right:16px;
+    }
+    .hyperlinks a:hover{
+      color:#c0392b;
+      text-decoration:underline;
+    }
+    footer{
+      text-align:center;
+      padding:22px;
+      color:var(--muted);
+      font-size:16px;
+    }
+    @media (max-width:700px){
+      header h1{font-size:30px}
+      nav a{display:inline-block; margin:6px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Web-sayt yaratish texnologiyalari</h1>
+    <p>Kompyuter grafikasi va web-dizayn fani uchun tayyor amaliy topshiriq</p>
+  </header>
+
+  <nav>
+    <a href="#kirish">Kirish</a>
+    <a href="#texnologiyalar">Texnologiyalar</a>
+    <a href="#jarayon">Yaratish jarayoni</a>
+    <a href="#namuna">Namuna</a>
+    <a href="#xulosa">Xulosa</a>
+  </nav>
+
+  <div class="container">
+    <section id="kirish" class="card">
+      <h2>Kirish</h2>
+      <p>
+        Web-sayt yaratish texnologiyalari zamonaviy axborot tizimlarining muhim qismi hisoblanadi.
+        Web-sayt yaratishda sahifa tuzilmasi, dizayni, funksionalligi va foydalanuvchiga qulayligi
+        asosiy o‘rinda turadi. Ushbu sahifada web-sayt tayyorlashda ishlatiladigan asosiy texnologiyalar
+        haqida qisqacha ma’lumot berilgan.
+      </p>
+    </section>
+
+    <section id="texnologiyalar" class="card">
+      <h2>Asosiy texnologiyalar</h2>
+      <div class="grid">
+        <div>
+          <h3>HTML</h3>
+          <p>Web-sahifaning tuzilishini yaratadi. Matn, sarlavha, rasm, jadval va havolalarni joylashtiradi.</p>
+        </div>
+        <div>
+          <h3>CSS</h3>
+          <p>Sahifaning tashqi ko‘rinishini bezatadi. Rang, shrift, o‘lcham, joylashuv va animatsiyalarni boshqaradi.</p>
+        </div>
+        <div>
+          <h3>JavaScript</h3>
+          <p>Interaktivlikni ta’minlaydi. Tugmalar, forma tekshiruvi, dinamik o‘zgarishlar va foydalanuvchi bilan aloqani kuchaytiradi.</p>
+        </div>
+        <div>
+          <h3>Hosting va domen</h3>
+          <p>Tayyor saytni internetga joylashtirish uchun hosting, foydalanuvchilar topishi uchun esa domen nomi kerak bo‘ladi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="jarayon" class="card">
+      <h2>Web-sayt yaratish bosqichlari</h2>
+      <ul>
+        <li>Mavzuni tanlash va reja tuzish</li>
+        <li>Sahifa maketini ishlab chiqish</li>
+        <li>HTML orqali tuzilma yaratish</li>
+        <li>CSS yordamida dizayn berish</li>
+        <li>Kerak bo‘lsa JavaScript bilan interaktivlik qo‘shish</li>
+        <li>Saytni tekshirish va internetga joylashtirish</li>
+      </ul>
+    </section>
+
+    <section id="namuna" class="card">
+      <h2>Oddiy kod namunasi</h2>
+      <div class="code">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Mening birinchi saytim&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Assalomu alaykum!&lt;/h1&gt;
+  &lt;p&gt;Bu mening birinchi web-saytim.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</div>
+
+      <h3>Gipermurojaatlarga stil berish namunasi</h3>
+      <div class="code">a {
+  color: darkblue;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  color: red;
+  text-decoration: underline;
+}</div>
+
+      <div class="hyperlinks">
+        <a href="https://developer.mozilla.org/" target="_blank">MDN Web Docs</a>
+        <a href="https://www.w3schools.com/" target="_blank">W3Schools</a>
+      </div>
+
+      <a class="btn" href="#xulosa">Xulosaga o‘tish</a>
+    </section>
+
+    <section id="xulosa" class="card">
+      <h2>Xulosa</h2>
+      <p>
+        Xulosa qilib aytganda, web-sayt yaratish texnologiyalari HTML, CSS va JavaScript kabi asosiy
+        vositalarga tayangan holda amalga oshiriladi. To‘g‘ri tuzilgan web-sahifa foydalanuvchi uchun
+        qulay, chiroyli va samarali bo‘ladi. Bugungi kunda web-texnologiyalarni bilish har bir IT
+        yo‘nalishidagi talaba uchun muhim hisoblanadi.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Talaba ma’lumotlari</h2>
+      <p><strong>Bajardi:</strong> NORMURODOV OZODBEK BAXRON O‘G‘LI</p>
+      <p><strong>Fan:</strong> Kompyuter grafikasi va web-dizayn</p>
+      <p><strong>Mavzu:</strong> Web-sayt yaratish texnologiyalari</p>
+    </section>
+  </div>
+
+  <footer>
+    © 2026 | Kompyuter grafikasi va web-dizayn fanidan amaliy ish
+  </footer>
+</body>
+</html>
